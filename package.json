@@ -1,0 +1,24 @@
+{
+  "name": "graphql-sandbox",
+  "version": "1.0.0",
+  "description": "An environment to play with graphql.",
+  "homepage": "https://github.com/saadurrehman8113/graphql-sandbox#readme",
+  "bugs": {
+    "url": "https://github.com/saadurrehman8113/graphql-sandbox/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saadurrehman8113/graphql-sandbox.git"
+  },
+  "license": "ISC",
+  "author": "Saad UR Rehman",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.2.0",
+    "graphql": "^16.12.0"
+  }
+}
